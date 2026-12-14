@@ -1,0 +1,68 @@
+{
+  "redirectIp": "auto",
+  "backend": {
+    "host": "127.0.0.1",
+    "port": 5595,
+    "tls": false,
+    "rejectUnauthorized": false
+  },
+  "proxy": {
+    "mode": "terminate",
+    "bindHost": "0.0.0.0",
+    "httpsPort": 443,
+    "httpPort": 80,
+    "certDir": "out/certs",
+    "idleTimeoutMs": 0
+  },
+  "dns": {
+    "bindHost": "0.0.0.0",
+    "port": 53,
+    "upstream": [
+      "1.1.1.1",
+      "8.8.8.8"
+    ],
+    "ttl": 30,
+    "log": true,
+    "logAll": false
+  },
+  "domains": {
+    "redirect": [
+      "epicgames.com",
+      "*.epicgames.com",
+      "*.ol.epicgames.com",
+      "*.on.epicgames.com",
+      "*.ak.epicgames.com",
+      "epicgames.dev",
+      "*.epicgames.dev",
+      "*.api.epicgames.dev",
+      "fortnite.com",
+      "*.fortnite.com",
+      "unrealengine.com",
+      "*.unrealengine.com",
+      "*.epicgamescdn.com"
+    ],
+    "extraRedirect": [],
+    "extraHosts": []
+  },
+  "qos": {
+    "enabled": true,
+    "port": 22223,
+    "region": "NAE"
+  },
+  "buildAliases": {
+    "7463579": "7609292"
+  },
+  "tcpForwards": [],
+  "routes": [
+    {
+      "match": "fortnitewaitingroom-public-service-prod.ol.epicgames.com",
+      "host": "127.0.0.1",
+      "port": 3552
+    },
+    {
+      "match": "*.ol.epicgames.com",
+      "host": "127.0.0.1",
+      "port": 3552
+    }
+  ]
+}

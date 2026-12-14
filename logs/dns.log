@@ -1,0 +1,89 @@
+2026-12-10 19:47:01 [dns] redirect target 192.168.0.51
+2026-12-10 19:47:01 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-10 19:47:01 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-10 19:47:01 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-10 20:17:38 [dns] redirect target 192.168.0.51
+2026-12-10 20:17:38 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-10 20:17:38 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-10 20:17:38 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-11 10:06:35 [dns] redirect target 192.168.0.51
+2026-12-11 10:06:35 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-11 10:06:35 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-11 10:06:35 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-11 17:35:42 [dns] redirect target 192.168.0.51
+2026-12-11 17:35:42 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-11 17:35:42 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-11 17:35:42 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-11 18:20:08 [dns] redirect target 192.168.0.51
+2026-12-11 18:20:08 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-11 18:20:08 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-11 18:20:08 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-11 19:08:22 [dns] redirect target 192.168.0.51
+2026-12-11 19:08:22 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-11 19:08:22 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-11 19:08:22 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-11 20:17:48 [dns] redirect target 192.168.0.51
+2026-12-11 20:17:48 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-11 20:17:48 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-11 20:17:48 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-11 20:48:36 [dns] redirect target 192.168.0.51
+2026-12-11 20:48:36 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-11 20:48:36 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-11 20:48:36 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-12 08:07:14 [dns] redirect target 192.168.0.51
+2026-12-12 08:07:14 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-12 08:07:14 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-12 08:07:14 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-12 15:36:15 [dns] redirect target 192.168.0.51
+2026-12-12 15:36:15 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-12 15:36:15 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-12 15:36:15 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-13 11:17:14 [dns] redirect target 192.168.0.51
+2026-12-13 11:17:14 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-13 11:17:14 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-13 11:17:14 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-13 11:20:56 [dns] redirect target 192.168.0.51
+2026-12-13 11:20:56 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-13 11:20:56 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-13 11:20:56 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-13 20:58:00 [dns] redirect target 192.168.0.51
+2026-12-13 20:58:00 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-13 20:58:00 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-13 20:58:00 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-14 10:46:09 [dns] redirect target 192.168.0.51
+2026-12-14 10:46:09 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 10:46:09 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 10:46:09 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-14 10:47:06 [dns] redirect target 192.168.0.51
+2026-12-14 10:47:06 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 10:47:06 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 10:47:06 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-14 15:09:09 [dns] redirect target 192.168.0.51
+2026-12-14 15:09:09 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 15:09:09 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 15:09:09 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-14 15:24:32 [dns] redirect target 192.168.0.51
+2026-12-14 15:24:32 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 15:24:32 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 15:24:32 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-14 15:30:14 [dns] redirect target 192.168.0.51
+2026-12-14 15:30:14 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 15:30:14 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 15:30:14 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-14 15:52:50 [dns] redirect target 192.168.0.51
+2026-12-14 15:52:50 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 15:52:50 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 15:52:50 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-14 16:47:03 [dns] redirect target 192.168.0.51
+2026-12-14 16:47:03 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 16:47:03 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 16:47:03 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-14 18:32:48 [dns] redirect target 192.168.0.51
+2026-12-14 18:32:48 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 18:32:48 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 18:32:48 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown

@@ -1,0 +1,19 @@
+{
+  "name": "ogfn-switch",
+  "version": "1.3.0",
+  "private": true,
+  "description": "OGFN SWITCH: DNS + TLS gateway that points a modded Nintendo Switch's Epic Games traffic at a local Fortnite backend",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "start": "node src/services/tls-gateway/tls-gateway-process.mjs",
+    "certs": "node src/provisioning/certificate-authority/certificate-authority-generator.mjs",
+    "hosts": "node src/provisioning/atmosphere-hosts/atmosphere-hosts-file-generator.mjs",
+    "dns": "node src/services/dns-redirector/dns-redirector-process.mjs",
+    "proxy": "node src/services/tls-gateway/tls-gateway-process.mjs",
+    "shim": "node src/services/core-shim/core-shim-process.mjs",
+    "control": "node src/control-server.mjs"
+  }
+}
