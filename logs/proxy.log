@@ -1221,3 +1221,70 @@ exited with code unknown
 2026-12-14 18:45:55 [http] fortnite-public-service-prod11.ol.epicgames.com < HTTP/1.1 204 No Content
 2026-12-14 18:47:21 [http] fortnite-public-service-prod11.ol.epicgames.com > GET /fortnite/api/matchmaking/session/1fdc9b25638b2412c057e0f88e7ef8d6 HTTP/1.1
 exited with code unknown
+2026-12-14 20:24:12 [gateway] mode=terminate listening on 0.0.0.0:443 and :80
+2026-12-14 20:24:12 [gateway] default upstream 127.0.0.1:5595
+2026-12-14 20:24:12 [gateway] allow inbound TCP 443 from your console subnet in the firewall
+2026-12-14 20:24:12 [conn] tcp from 127.0.0.1
+2026-12-14 20:24:12 [conn] 127.0.0.1 closed during the TLS handshake (certificate rejected by client?)
+2026-12-14 20:24:12 [tls] handshake failed from unknown: ECONNRESET
+2026-12-14 20:25:45 [conn] tcp from 192.168.0.34
+2026-12-14 20:25:45 [tls] datarouter.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:25:45 [http] datarouter.ol.epicgames.com > POST /datarouter/api/v1/public/data?SessionID=%7B2D18BBE2-08DF-5A31-3327-876E8425BB8F%7D&AppID=Fortnite.Fortnite&AppVersion=12.10.0%20-%20%2B%2BFortnite%2BRelease-12.10-CL-11794982&UserID=0003ebca08df5a311cfdad695997f008%7C%7C%7C87666e3d-2c03-5169-a22c-41cf69c70f8a%7C&AppEnvironment=datacollector-bi
+2026-12-14 20:25:45 [http] datarouter.ol.epicgames.com < HTTP/1.1 204 No Content
+2026-12-14 20:25:58 [http] datarouter.ol.epicgames.com > POST /datarouter/api/v1/public/data?SessionID=%7B00059002-08DF-5A31-1DF3-BE405B70623E%7D&AppID=Fortnite.Fortnite&AppVersion=1.0.0%20-%20%2B%2BFortnite%2BRelease-12.10-CL-11794982&UserID=0003ebca08df5a311cfdad695997f008%7C%7C%7C87666e3d-2c03-5169-a22c-41cf69c70f8a%7C&AppEnvironment=datacollector-bina
+2026-12-14 20:25:58 [tls] account-public-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:25:58 [http] account-public-service-prod.ol.epicgames.com > POST /account/api/oauth/token HTTP/1.1
+2026-12-14 20:25:58 [http] account-public-service-prod.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:25:58 [tls] fortnite-public-service-prod11.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:25:58 [http] fortnite-public-service-prod11.ol.epicgames.com > GET /fortnite/api/v2/versioncheck/Switch?version=%2B%2BFortnite%2BRelease-12.10-CL-11794982-Switch HTTP/1.1
+2026-12-14 20:25:58 [http] fortnite-public-service-prod11.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:21 [tls] fortnitewaitingroom-public-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:21 [http] fortnitewaitingroom-public-service-prod.ol.epicgames.com > GET /waitingroom/api/waitingroom HTTP/1.1
+2026-12-14 20:26:21 [http] fortnitewaitingroom-public-service-prod.ol.epicgames.com < HTTP/1.1 204 No Content
+2026-12-14 20:26:21 [http] account-public-service-prod.ol.epicgames.com > GET /account/api/public/account/f3a1e0a3a4bb1ce7f65c9fc94e08d102 HTTP/1.1
+2026-12-14 20:26:21 [http] account-public-service-prod.ol.epicgames.com > GET /account/api/public/account/f3a1e0a3a4bb1ce7f65c9fc94e08d102/externalAuths HTTP/1.1
+2026-12-14 20:26:22 [tls] channels-public-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:22 [http] channels-public-service-prod.ol.epicgames.com > POST /api/v1/user/setting HTTP/1.1
+2026-12-14 20:26:22 [http] fortnite-public-service-prod11.ol.epicgames.com > POST /fortnite/api/game/v2/tryPlayOnPlatform/account/f3a1e0a3a4bb1ce7f65c9fc94e08d102?platform=SWITCH HTTP/1.1
+2026-12-14 20:26:22 [http] channels-public-service-prod.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:22 [tls] lightswitch-public-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:22 [http] lightswitch-public-service-prod.ol.epicgames.com > GET /lightswitch/api/service/bulk/status?serviceId=Fortnite HTTP/1.1
+2026-12-14 20:26:22 [http] lightswitch-public-service-prod.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:22 [http] fortnite-public-service-prod11.ol.epicgames.com > POST /fortnite/api/game/v2/profile/f3a1e0a3a4bb1ce7f65c9fc94e08d102/client/QueryProfile?profileId=common_core&rvn=-1 HTTP/1.1
+2026-12-14 20:26:24 [tls] content-controls-prod.ak.epicgames.com -> 127.0.0.1:5595
+2026-12-14 20:26:24 [http] content-controls-prod.ak.epicgames.com > GET /content-controls/f3a1e0a3a4bb1ce7f65c9fc94e08d102 HTTP/1.1
+2026-12-14 20:26:24 [http] content-controls-prod.ak.epicgames.com < HTTP/1.1 404 Not Found
+2026-12-14 20:26:27 [tls] friends-public-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:27 [http] friends-public-service-prod.ol.epicgames.com > GET /friends/api/v1/f3a1e0a3a4bb1ce7f65c9fc94e08d102/blocklist HTTP/1.1
+2026-12-14 20:26:27 [http] friends-public-service-prod.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:27 [tls] social-ban-public-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:27 [http] social-ban-public-service-prod.ol.epicgames.com > GET /socialban/api/public/v1/f3a1e0a3a4bb1ce7f65c9fc94e08d102 HTTP/1.1
+2026-12-14 20:26:27 [http] social-ban-public-service-prod.ol.epicgames.com < HTTP/1.1 204 No Content
+2026-12-14 20:26:27 [tls] party-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:27 [http] party-service-prod.ol.epicgames.com > GET /party/api/v1/Fortnite/user/f3a1e0a3a4bb1ce7f65c9fc94e08d102 HTTP/1.1
+2026-12-14 20:26:27 [http] party-service-prod.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:27 [tls] fortnitecontent-website-prod07.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:27 [http] fortnitecontent-website-prod07.ol.epicgames.com > GET /content/api/pages/fortnite-game HTTP/1.1
+2026-12-14 20:26:27 [http] fortnitecontent-website-prod07.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:27 [http] datarouter.ol.epicgames.com > POST /datarouter/api/v1/public/data?SessionID=%7B2D18BBE2-08DF-5A31-3327-876E8425BB8F%7D&AppID=Fortnite.Fortnite&AppVersion=12.10.0%20-%20%2B%2BFortnite%2BRelease-12.10-CL-11794982&UserID=0003ebca08df5a311cfdad695997f008%7Cf3a1e0a3a4bb1ce7f65c9fc94e08d102%7C%7C87666e3d-2c03-5169-a22c-41cf69c70f8a%7C
+2026-12-14 20:26:33 [http] fortnite-public-service-prod11.ol.epicgames.com > GET /fortnite/api/calendar/v1/timeline HTTP/1.1
+2026-12-14 20:26:33 [http] friends-public-service-prod.ol.epicgames.com > GET /friends/api/v1/f3a1e0a3a4bb1ce7f65c9fc94e08d102/summary HTTP/1.1
+2026-12-14 20:26:33 [http] friends-public-service-prod.ol.epicgames.com > GET /friends/api/v1/f3a1e0a3a4bb1ce7f65c9fc94e08d102/recent/fortnite HTTP/1.1
+2026-12-14 20:26:33 [http] friends-public-service-prod.ol.epicgames.com > GET /friends/api/v1/f3a1e0a3a4bb1ce7f65c9fc94e08d102/settings HTTP/1.1
+2026-12-14 20:26:33 [http] party-service-prod.ol.epicgames.com > GET /party/api/v1/Fortnite/user/f3a1e0a3a4bb1ce7f65c9fc94e08d102/notifications/undelivered/count HTTP/1.1
+2026-12-14 20:26:33 [http] fortnite-public-service-prod11.ol.epicgames.com > GET /fortnite/api/storefront/v2/catalog HTTP/1.1
+2026-12-14 20:26:33 [http] fortnite-public-service-prod11.ol.epicgames.com > GET /fortnite/api/game/v2/privacy/account/f3a1e0a3a4bb1ce7f65c9fc94e08d102 HTTP/1.1
+2026-12-14 20:26:33 [http] fortnite-public-service-prod11.ol.epicgames.com > POST /fortnite/api/game/v2/profile/f3a1e0a3a4bb1ce7f65c9fc94e08d102/client/QueryProfile?profileId=athena&rvn=-1 HTTP/1.1
+2026-12-14 20:26:33 [http] fortnite-public-service-prod11.ol.epicgames.com > POST /fortnite/api/game/v2/profile/f3a1e0a3a4bb1ce7f65c9fc94e08d102/client/QueryProfile?profileId=creative&rvn=-1 HTTP/1.1
+2026-12-14 20:26:36 [tls] presence-public-service-prod.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:36 [http] presence-public-service-prod.ol.epicgames.com > GET /presence/api/v1/_/f3a1e0a3a4bb1ce7f65c9fc94e08d102/last-online HTTP/1.1
+2026-12-14 20:26:36 [http] presence-public-service-prod.ol.epicgames.com > GET /presence/api/v1/Fortnite/f3a1e0a3a4bb1ce7f65c9fc94e08d102/subscriptions/nudged HTTP/1.1
+2026-12-14 20:26:36 [http] presence-public-service-prod.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:36 [http] presence-public-service-prod.ol.epicgames.com > GET /presence/api/v1/_/f3a1e0a3a4bb1ce7f65c9fc94e08d102/subscriptions HTTP/1.1
+2026-12-14 20:26:36 [http] account-public-service-prod.ol.epicgames.com > GET /account/api/public/account?accountId=4057a1c026f948619d2eec14fea6980e&accountId=686ae617fa73811e2b20bbdaa231fb97&accountId=8f749034005a4321d2dc5dc66c3a682e HTTP/1.1
+2026-12-14 20:26:38 [tls] events-public-service-live.ol.epicgames.com -> 127.0.0.1:3552
+2026-12-14 20:26:38 [http] events-public-service-live.ol.epicgames.com > GET /api/v1/events/Fortnite/download/f3a1e0a3a4bb1ce7f65c9fc94e08d102?region=NAE&platform=Switch&teamAccountIds=f3a1e0a3a4bb1ce7f65c9fc94e08d102 HTTP/1.1
+2026-12-14 20:26:38 [http] events-public-service-live.ol.epicgames.com < HTTP/1.1 200 OK
+2026-12-14 20:26:38 [http] fortnite-public-service-prod11.ol.epicgames.com > POST /fortnite/api/statsv2/query HTTP/1.1
+2026-12-14 20:26:38 [http] fortnite-public-service-prod11.ol.epicgames.com > POST /fortnite/api/game/v2/profile/f3a1e0a3a4bb1ce7f65c9fc94e08d102/client/ClientQuestLogin?profileId=athena&rvn=2470 HTTP/1.1
+2026-12-14 20:27:21 [http] account-public-service-prod.ol.epicgames.com > GET /account/api/oauth/verify HTTP/1.1

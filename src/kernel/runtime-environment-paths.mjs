@@ -17,6 +17,7 @@ export const HOSTS_FILE = path.join(SD_HOSTS_DIR, 'default.txt');
 
 export const BUNDLED_ASSETS_DIR = path.join(ROOT, 'src', 'assets');
 export const BUNDLED_PATCHES_DIR = path.join(BUNDLED_ASSETS_DIR, 'exefs_patches');
+export const BUNDLED_OPENSSL_DIR = path.join(BUNDLED_ASSETS_DIR, 'openssl');
 
 export const DEFAULT_CERT_DIR_SETTING = path.relative(ROOT, CERT_DIR).split(path.sep).join('/');
 

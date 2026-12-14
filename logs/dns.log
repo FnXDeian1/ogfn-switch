@@ -87,3 +87,7 @@ exited with code unknown
 2026-12-14 18:32:48 [dns] listening on udp+tcp 0.0.0.0:53
 2026-12-14 18:32:48 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
 exited with code unknown
+2026-12-14 20:24:13 [dns] redirect target 192.168.0.51
+2026-12-14 20:24:13 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-14 20:24:13 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-14 20:24:13 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running

@@ -7,8 +7,9 @@ import { log } from '../../kernel/structured-timestamp-logger.mjs';
 import { loadConfig } from '../../configuration/gateway-configuration-resolver.mjs';
 import { certSans } from '../../configuration/redirect-domain-catalog.mjs';
 import { serverCertificateExtensions } from './x509-extension-profile.mjs';
+import { describeOpensslFailure, locateOpenssl } from './openssl-toolchain-locator.mjs';
 
-export function generateCerts({ dir, sans, opensslBin = process.env.OPENSSL_BIN || 'openssl' }) {
+export function generateCerts({ dir, sans, openssl = locateOpenssl() }) {
   const names = [...new Set(sans.map((name) => name.trim().toLowerCase()).filter(Boolean))];
   if (!names.length) throw new Error('No certificate names were configured.');
 
@@ -22,7 +23,7 @@ export function generateCerts({ dir, sans, opensslBin = process.env.OPENSSL_BIN 
   const extensions = path.join(dir, 'server.ext');
   const serial = path.join(dir, 'ca.srl');
 
-  const run = (args) => execFileSync(opensslBin, args, { stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true });
+  const run = (args) => execFileSync(openssl.bin, args, { env: openssl.env, stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true });
 
   if (!fs.existsSync(caKey) || !fs.existsSync(caCert)) {
     run([
@@ -76,8 +77,7 @@ export function ensureCertificates() {
     generateCerts({ dir: config.proxy.certDir, sans: certSans(config) });
     return { ok: true, generated: true, missing };
   } catch (error) {
-    const detail = error.stderr?.toString().trim() || error.message || 'generation failed';
-    return { ok: false, generated: false, missing, error: detail };
+    return { ok: false, generated: false, missing, error: describeOpensslFailure(error) };
   }
 }
 
