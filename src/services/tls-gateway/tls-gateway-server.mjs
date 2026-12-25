@@ -26,7 +26,7 @@ export function createGateway(config, { logger = console } = {}) {
     if (forwards.length) {
       logger.log(
         `${ts()} [gateway] raw TCP forwards: `
-        + forwards.map((item) => `:${item.listenPort} -> ${item.host}:${item.port}`).join(', '),
+        + forwards.map((item) => `${item.bindHost}:${item.listenPort} -> ${item.host}:${item.port}`).join(', '),
       );
     }
   }
@@ -51,8 +51,9 @@ export function createGateway(config, { logger = console } = {}) {
         const forward = validateTcpForward(entry, index);
         const server = createTcpForwardListener({ ...context, forward });
         forwardServers.push(server);
-        const listenPort = await listen(server, forward.listenPort, config.proxy.bindHost, `TCP ${forward.listenPort}`);
-        forwards.push({ listenPort, host: forward.host, port: forward.port });
+        const bindHost = forward.bindHost ?? config.proxy.bindHost;
+        const listenPort = await listen(server, forward.listenPort, bindHost, `TCP ${forward.listenPort}`);
+        forwards.push({ bindHost, listenPort, host: forward.host, port: forward.port });
       }
 
       const ports = { httpsPort, httpPort, forwards };

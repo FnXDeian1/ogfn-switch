@@ -13,6 +13,9 @@ export function validateTcpForward(forward, index) {
   if (!forward || !forward.host || !Number.isInteger(forward.listenPort) || !Number.isInteger(forward.port)) {
     throw new Error(`tcpForwards[${index}] needs "host", integer "listenPort", and integer "port"`);
   }
+  if (forward.bindHost !== undefined && typeof forward.bindHost !== 'string') {
+    throw new Error(`tcpForwards[${index}].bindHost must be an IP address`);
+  }
   return forward;
 }
 

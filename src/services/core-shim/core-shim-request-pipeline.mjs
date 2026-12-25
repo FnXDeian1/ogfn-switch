@@ -58,13 +58,19 @@ export function createCoreShimRequestHandler({ config, upstream, qos, logOnce, w
     if (req.headers['user-agent']) req.headers['user-agent'] = aliasBuild(req.headers['user-agent']);
 
     const requestPath = pathOf(req.url);
+    const switchRequest = /(?:-Switch\b|\bSwitch\/)/i.test(req.headers['user-agent'] ?? '');
+    const xmppEndpoint = switchRequest && config.xmpp?.enabled
+      ? { address: config.redirectIp, port: config.xmpp.port }
+      : null;
     if (requestPath === WAITING_ROOM) {
       answerWaitingRoom(req, res);
       return;
     }
 
-    if (qos?.isAnswering() && req.method === 'GET' && (requestPath === SYSTEM_FILES || requestPath === ENGINE_INI_PATH)) {
-      sendSystemFile({ req, res, requestPath, upstream, section: qos.section }).catch(upstreamFailed(res));
+    const qosSection = qos?.isAnswering() ? qos.section : null;
+    if ((qosSection || xmppEndpoint) && req.method === 'GET' && (requestPath === SYSTEM_FILES || requestPath === ENGINE_INI_PATH)) {
+      if (xmppEndpoint) logOnce('xmpp-endpoint', `[shim] Switch XMPP endpoint is ${xmppEndpoint.address}:${xmppEndpoint.port}`);
+      sendSystemFile({ req, res, requestPath, upstream, section: qosSection, xmppEndpoint }).catch(upstreamFailed(res));
       return;
     }
 

@@ -70,12 +70,48 @@ function resolveBuildAliases(partial) {
     .filter(([from, to]) => /^\d+$/.test(from) && /^\d+$/.test(to)));
 }
 
+function resolveXmpp(partial = {}, redirectIp) {
+  const xmpp = {
+    enabled: true,
+    bindHost: redirectIp,
+    port: 5222,
+    ...partial,
+  };
+  xmpp.port = Number(xmpp.port);
+  if (typeof xmpp.enabled !== 'boolean') throw new Error('xmpp.enabled must be true or false');
+  if (!Number.isInteger(xmpp.port) || xmpp.port < 1 || xmpp.port > 65535) {
+    throw new Error(`xmpp.port must be a TCP port, got "${partial.port}"`);
+  }
+  if (!net.isIPv4(xmpp.bindHost)) throw new Error(`xmpp.bindHost must be an IPv4 address, got "${xmpp.bindHost}"`);
+  return xmpp;
+}
+
 export function resolveConfig(partial = {}) {
   const redirectIp = !partial.redirectIp || partial.redirectIp === 'auto'
     ? detectLanIp()
     : partial.redirectIp;
   if (!net.isIPv4(redirectIp)) {
     throw new Error(`redirectIp must be an IPv4 address, got "${redirectIp}"`);
+  }
+
+  const backend = {
+    host: DEFAULT_BACKEND_HOST,
+    port: RESOLVER_FALLBACK_BACKEND_PORT,
+    tls: false,
+    servername: null,
+    rejectUnauthorized: false,
+    ...partial.backend,
+  };
+  const xmpp = resolveXmpp(partial.xmpp, redirectIp);
+  const tcpForwards = [...(partial.tcpForwards ?? [])];
+  if (xmpp.enabled && !tcpForwards.some((entry) => entry?.purpose === 'xmpp')) {
+    tcpForwards.push({
+      purpose: 'xmpp',
+      bindHost: xmpp.bindHost,
+      listenPort: xmpp.port,
+      host: backend.host,
+      port: backend.port,
+    });
   }
 
   return {
@@ -85,20 +121,14 @@ export function resolveConfig(partial = {}) {
       extraRedirect: partial.domains?.extraRedirect ?? [],
       extraHosts: partial.domains?.extraHosts ?? [],
     },
-    backend: {
-      host: DEFAULT_BACKEND_HOST,
-      port: RESOLVER_FALLBACK_BACKEND_PORT,
-      tls: false,
-      servername: null,
-      rejectUnauthorized: false,
-      ...partial.backend,
-    },
+    backend,
     proxy: resolveProxy(partial.proxy),
     dns: resolveDns(partial.dns),
     qos: resolveQos(partial.qos),
+    xmpp,
     shim: { ...partial.shim },
     buildAliases: resolveBuildAliases(partial.buildAliases),
-    tcpForwards: partial.tcpForwards ?? [],
+    tcpForwards,
     routes: partial.routes ?? [],
   };
 }

@@ -91,3 +91,39 @@ exited with code unknown
 2026-12-14 20:24:13 [dns] 13 redirect entries, 2 upstream server(s)
 2026-12-14 20:24:13 [dns] listening on udp+tcp 0.0.0.0:53
 2026-12-14 20:24:13 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-15 13:40:25 [dns] redirect target 192.168.0.51
+2026-12-15 13:40:25 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-15 13:40:25 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-15 13:40:25 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-15 13:41:05 [dns] redirect target 192.168.0.51
+2026-12-15 13:41:05 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-15 13:41:05 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-15 13:41:05 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-15 13:43:52 [dns] redirect target 192.168.0.51
+2026-12-15 13:43:52 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-15 13:43:52 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-15 13:43:52 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-17 13:54:02 [dns] redirect target 192.168.0.50
+2026-12-17 13:54:02 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-17 13:54:02 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-17 13:54:02 [dns] set the console DNS to 192.168.0.50 (this PC) and keep this process running
+2026-12-22 19:35:03 [dns] redirect target 192.168.0.50
+2026-12-22 19:35:03 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-22 19:35:03 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-22 19:35:03 [dns] set the console DNS to 192.168.0.50 (this PC) and keep this process running
+2026-12-25 16:50:20 [dns] redirect target 192.168.0.51
+2026-12-25 16:50:20 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-25 16:50:20 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-25 16:50:20 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+exited with code unknown
+2026-12-25 16:52:07 [dns] redirect target 192.168.0.51
+2026-12-25 16:52:07 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-25 16:52:07 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-25 16:52:07 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running
+2026-12-25 17:13:12 [dns] redirect target 192.168.0.51
+2026-12-25 17:13:12 [dns] 13 redirect entries, 2 upstream server(s)
+2026-12-25 17:13:12 [dns] listening on udp+tcp 0.0.0.0:53
+2026-12-25 17:13:12 [dns] set the console DNS to 192.168.0.51 (this PC) and keep this process running

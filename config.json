@@ -49,6 +49,10 @@
     "port": 22223,
     "region": "NAE"
   },
+  "xmpp": {
+    "enabled": true,
+    "port": 5222
+  },
   "buildAliases": {
     "7463579": "7609292"
   },
